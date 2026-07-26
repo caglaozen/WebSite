@@ -1,0 +1,41 @@
+.gauge {
+  position: fixed;
+  right: clamp(0.75rem, 2vw, 1.75rem);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 6;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  pointer-events: none;
+}
+
+@media (max-width: 560px) {
+  .gauge {
+    display: none;
+  }
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  color: var(--color-text-muted);
+  writing-mode: vertical-rl;
+}
+
+.track {
+  width: 2px;
+  height: 24vh;
+  background: var(--color-line);
+  overflow: hidden;
+}
+
+.fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to top, var(--color-accent), #f7a04a);
+  transform: scaleY(0);
+  transform-origin: bottom center;
+}

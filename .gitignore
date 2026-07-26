@@ -1,0 +1,20 @@
+# Dependencies.
+node_modules/
+
+# Build output.
+dist/
+coverage/
+
+# Environment.
+.env
+.env.local
+
+# Raw AI-generated videos (frames extracted from them are committed instead).
+assets-raw/
+
+# IDE.
+.idea/
+.vscode/
+
+# OS.
+.DS_Store

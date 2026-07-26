@@ -1,0 +1,50 @@
+/*
+ * Global theme tokens and reset. Direction: "burger as an engineered object" —
+ * charred warm-black backdrop, ember accent, butcher-poster display type (Anton)
+ * against technical mono spec labels (IBM Plex Mono), Archivo for body copy.
+ */
+
+:root {
+  --color-bg: #0b0806;
+  --color-surface: #1a130d;
+  --color-text: #f3e9dc;
+  --color-text-muted: #9c8e7c;
+  --color-accent: #e8611c;
+  --color-line: rgba(243, 233, 220, 0.14);
+
+  --font-display: 'Anton', 'Arial Narrow', sans-serif;
+  --font-body: 'Archivo', 'Helvetica Neue', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'SFMono-Regular', monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--color-bg);
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--color-text);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-accent);
+  color: var(--color-bg);
+}
+
+a,
+button {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 3px;
+}
